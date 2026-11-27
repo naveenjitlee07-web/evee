@@ -1,0 +1,2 @@
+# Chargeasy portfolio
+Open index.html to preview. Upload index.html, style.css and script.js to your GitHub repository root. In Settings > Pages select Deploy from a branch, main, / (root), Save. This is a static redesign concept based on available Figma text. UI mockups are HTML/CSS reconstructions, not original screenshots. AI responses are illustrative. No external image dependencies. The reference website could not be retrieved; visual matching is not verified.
